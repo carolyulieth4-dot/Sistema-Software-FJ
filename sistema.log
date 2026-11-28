@@ -1,0 +1,183 @@
+2026-11-27 00:01:56 | INFO | Cliente registrado: Laura Gómez
+2026-11-27 00:01:56 | ERROR | Operación 2: datos de cliente inválidos.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 58, in ejecutar_pruebas
+    Cliente("C002", "A", "correo-no-valido", "123")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\cliente.py", line 9, in __init__
+    self.nombre = nombre
+    ^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\cliente.py", line 20, in nombre
+    raise DatosInvalidosError("El nombre debe tener al menos dos caracteres.")
+excepciones.DatosInvalidosError: El nombre debe tener al menos dos caracteres.
+2026-11-27 00:01:56 | INFO | Servicio agregado: Sala de reuniones
+2026-11-27 00:01:56 | INFO | Servicio agregado: Proyector
+2026-11-27 00:01:56 | INFO | Servicio agregado: Asesoría tecnológica
+2026-11-27 00:01:56 | ERROR | Operación 6: creación de servicio inválido.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 92, in ejecutar_pruebas
+    ReservaSala("S002", "Sala inválida", -100, 0)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\reserva_salas.py", line 6, in __init__
+    super().__init__(identificador, nombre, tarifa_base, disponible)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\servicio.py", line 11, in __init__
+    raise DatosInvalidosError("La tarifa base debe ser un número positivo.")
+excepciones.DatosInvalidosError: La tarifa base debe ser un número positivo.
+2026-11-27 00:01:56 | INFO | Reserva R001 creada para Laura Gómez.
+2026-11-27 00:01:56 | INFO | Reserva R001 confirmada.
+2026-11-27 00:01:56 | INFO | Reserva R001 procesada. Costo: 119000.00
+2026-11-27 00:01:56 | INFO | Finalizó el intento de procesamiento de reserva R001.
+2026-11-27 00:01:56 | ERROR | Operación 8: reserva excede capacidad.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 109, in ejecutar_pruebas
+    sistema.crear_reserva("R002", cliente1, sala, 2, personas=20)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 36, in crear_reserva
+    reserva = Reserva(identificador, cliente, servicio, duracion, **parametros)
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\reserva.py", line 17, in __init__
+    servicio.validar_parametros(**parametros)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\reserva_salas.py", line 16, in validar_parametros
+    raise DatosInvalidosError("La cantidad de personas supera la capacidad de la sala.")
+excepciones.DatosInvalidosError: La cantidad de personas supera la capacidad de la sala.
+2026-11-27 00:01:56 | INFO | Reserva R003 creada para Laura Gómez.
+2026-11-27 00:01:56 | INFO | Reserva R003 confirmada.
+2026-11-27 00:01:56 | INFO | Reserva R004 creada para Laura Gómez.
+2026-11-27 00:01:56 | INFO | Reserva R004 cancelada.
+2026-11-27 00:01:56 | ERROR | Demostración de encadenamiento de excepciones.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 136, in ejecutar_pruebas
+    int("dato-no-numerico")
+    ~~~^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'dato-no-numerico'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 138, in ejecutar_pruebas
+    raise DatosInvalidosError("No se pudo convertir el dato de prueba.") from error
+excepciones.DatosInvalidosError: No se pudo convertir el dato de prueba.
+2026-11-27 00:01:56 | INFO | Finalizó la batería de pruebas.
+2026-11-27 00:33:36 | INFO | Cliente registrado: Laura Gómez
+2026-11-27 00:33:36 | ERROR | Operación 2: datos de cliente inválidos.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 58, in ejecutar_pruebas
+    Cliente("C002", "A", "correo-no-valido", "123")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\cliente.py", line 9, in __init__
+    self.nombre = nombre
+    ^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\cliente.py", line 20, in nombre
+    raise DatosInvalidosError("El nombre debe tener al menos dos caracteres.")
+excepciones.DatosInvalidosError: El nombre debe tener al menos dos caracteres.
+2026-11-27 00:33:36 | INFO | Servicio agregado: Sala de reuniones
+2026-11-27 00:33:36 | INFO | Servicio agregado: Proyector
+2026-11-27 00:33:36 | INFO | Servicio agregado: Asesoría tecnológica
+2026-11-27 00:33:36 | ERROR | Operación 6: creación de servicio inválido.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 92, in ejecutar_pruebas
+    ReservaSala("S002", "Sala inválida", -100, 0)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\reserva_salas.py", line 6, in __init__
+    super().__init__(identificador, nombre, tarifa_base, disponible)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\servicio.py", line 11, in __init__
+    raise DatosInvalidosError("La tarifa base debe ser un número positivo.")
+excepciones.DatosInvalidosError: La tarifa base debe ser un número positivo.
+2026-11-27 00:33:36 | INFO | Reserva R001 creada para Laura Gómez.
+2026-11-27 00:33:36 | INFO | Reserva R001 confirmada.
+2026-11-27 00:33:36 | INFO | Reserva R001 procesada. Costo: 119000.00
+2026-11-27 00:33:36 | INFO | Finalizó el intento de procesamiento de reserva R001.
+2026-11-27 00:33:36 | ERROR | Operación 8: reserva excede capacidad.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 109, in ejecutar_pruebas
+    sistema.crear_reserva("R002", cliente1, sala, 2, personas=20)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 36, in crear_reserva
+    reserva = Reserva(identificador, cliente, servicio, duracion, **parametros)
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\reserva.py", line 33, in __init__
+    servicio.validar_parametros(**parametros)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\reserva_salas.py", line 16, in validar_parametros
+    raise DatosInvalidosError("La cantidad de personas supera la capacidad de la sala.")
+excepciones.DatosInvalidosError: La cantidad de personas supera la capacidad de la sala.
+2026-11-27 00:33:36 | INFO | Reserva R003 creada para Laura Gómez.
+2026-11-27 00:33:36 | INFO | Reserva R003 confirmada.
+2026-11-27 00:33:36 | INFO | Reserva R004 creada para Laura Gómez.
+2026-11-27 00:33:36 | INFO | Reserva R004 cancelada.
+2026-11-27 00:33:36 | ERROR | Demostración de encadenamiento de excepciones.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 136, in ejecutar_pruebas
+    int("dato-no-numerico")
+    ~~~^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'dato-no-numerico'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 138, in ejecutar_pruebas
+    raise DatosInvalidosError("No se pudo convertir el dato de prueba.") from error
+excepciones.DatosInvalidosError: No se pudo convertir el dato de prueba.
+2026-11-27 00:33:36 | INFO | Finalizó la batería de pruebas.
+2026-11-27 20:57:19 | INFO | Cliente registrado: Laura Gómez
+2026-11-27 20:57:19 | ERROR | Operación 2: datos de cliente inválidos.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 58, in ejecutar_pruebas
+    Cliente("C002", "A", "correo-no-valido", "123")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\cliente.py", line 9, in __init__
+    self.nombre = nombre
+    ^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\cliente.py", line 20, in nombre
+    raise DatosInvalidosError("El nombre debe tener al menos dos caracteres.")
+excepciones.DatosInvalidosError: El nombre debe tener al menos dos caracteres.
+2026-11-27 20:57:19 | INFO | Servicio agregado: Sala de reuniones
+2026-11-27 20:57:19 | INFO | Servicio agregado: Proyector
+2026-11-27 20:57:19 | INFO | Servicio agregado: Asesoría tecnológica
+2026-11-27 20:57:19 | ERROR | Operación 6: creación de servicio inválido.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 92, in ejecutar_pruebas
+    ReservaSala("S002", "Sala inválida", -100, 0)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\reserva_salas.py", line 6, in __init__
+    super().__init__(identificador, nombre, tarifa_base, disponible)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\servicio.py", line 11, in __init__
+    raise DatosInvalidosError("La tarifa base debe ser un número positivo.")
+excepciones.DatosInvalidosError: La tarifa base debe ser un número positivo.
+2026-11-27 20:57:19 | INFO | Reserva R001 creada para Laura Gómez.
+2026-11-27 20:57:19 | INFO | Reserva R001 confirmada.
+2026-11-27 20:57:19 | INFO | Reserva R001 procesada. Costo: 119000.00
+2026-11-27 20:57:19 | INFO | Finalizó el intento de procesamiento de reserva R001.
+2026-11-27 20:57:19 | ERROR | Operación 8: reserva excede capacidad.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 109, in ejecutar_pruebas
+    sistema.crear_reserva("R002", cliente1, sala, 2, personas=20)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 36, in crear_reserva
+    reserva = Reserva(identificador, cliente, servicio, duracion, **parametros)
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\reserva.py", line 33, in __init__
+    servicio.validar_parametros(**parametros)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\reserva_salas.py", line 16, in validar_parametros
+    raise DatosInvalidosError("La cantidad de personas supera la capacidad de la sala.")
+excepciones.DatosInvalidosError: La cantidad de personas supera la capacidad de la sala.
+2026-11-27 20:57:19 | INFO | Reserva R003 creada para Laura Gómez.
+2026-11-27 20:57:19 | INFO | Reserva R003 confirmada.
+2026-11-27 20:57:19 | INFO | Reserva R004 creada para Laura Gómez.
+2026-11-27 20:57:19 | INFO | Reserva R004 cancelada.
+2026-11-27 20:57:19 | ERROR | Demostración de encadenamiento de excepciones.
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 136, in ejecutar_pruebas
+    int("dato-no-numerico")
+    ~~~^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'dato-no-numerico'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\USER\Documents\UNAD\CURSOS\5.QUINTO SEMESTRE\PROGRAMACIÓN\TAREA 4\Software_FJ_Proyecto_Python\Software_FJ\main.py", line 138, in ejecutar_pruebas
+    raise DatosInvalidosError("No se pudo convertir el dato de prueba.") from error
+excepciones.DatosInvalidosError: No se pudo convertir el dato de prueba.
+2026-11-27 20:57:19 | INFO | Finalizó la batería de pruebas.
